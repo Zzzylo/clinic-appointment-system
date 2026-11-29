@@ -1,4 +1,4 @@
-package com.mycompany.main_1;
+package model;
 
 import java.time.LocalDate;
 import java.time.LocalTime;
