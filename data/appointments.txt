@@ -1,1 +1,4 @@
 A001|0992283|D001|2026-12-06|08:00|Consultation|Completed
+A002|0992283|D001|2026-12-06|09:00|Consultation|Booked
+A003|0992283|D001|2026-12-08|08:00|Consultation|Booked
+A004|0992283|D003|2026-12-08|09:00|Consultation|Booked
